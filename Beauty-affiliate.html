@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Top Beauty Picks – Curated for You</title>
+  <style>
+    :root {
+      --primary-color: #f8f2f7;
+      --accent-color: #e91e63;
+      --text-color: #333;
+      --card-bg: #fff;
+      --shadow: rgba(0, 0, 0, 0.1);
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--primary-color);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--accent-color);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+
+    main {
+      padding: 2rem 1rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .intro h2 {
+      color: var(--accent-color);
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 8px;
+      box-shadow: 0 4px 8px var(--shadow);
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .card img {
+      max-width: 100%;
+      border-radius: 6px;
+    }
+
+    .card h3 {
+      margin-top: 1rem;
+      color: var(--accent-color);
+    }
+
+    .card p {
+      font-size: 0.9rem;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--accent-color);
+      color: white;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: background 0.3s ease;
+    }
+
+    .card a:hover {
+      background: #c2185b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: #eee;
+      font-size: 0.8rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Glow Up with Top Beauty Finds</h1>
+    <p>Discover handpicked skincare, makeup & haircare products. Trusted reviews and links to top-rated Amazon items.</p>
+  </header>
+
+  <main>
+
+    <section class="intro">
+      <h2>Why Trust These Picks?</h2>
+      <p>
+        These beauty products are trending on Pinterest and backed by thousands of real Amazon reviews. Whether you're looking to refresh your skincare routine, upgrade your makeup bag, or explore self-care essentials – these picks are curated to help you glow inside & out.
+      </p>
+    </section>
+
+    <div class="card-container">
+
+      <!-- Product 1 -->
+      <div class="card">
+        <img src= "IMG-20250811-WA0000.jpg"alt="Vitamin C Serum" />
+        <h3>Vitamin C Brightening Serum</h3>
+        <p>Fades dark spots, brightens skin, and improves texture. A must-have for glowing skin.</p>
+        <a href="https://amzn.in/d/4XaDH5i" target="_blank">Buy on Amazon</a>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="card">
+        <img src="IMG-20250811-WA0002.jpg" alt="Jade Roller Set" />
+        <h3>Jade Roller + Gua Sha Set</h3>
+        <p>Boost circulation and reduce puffiness with this soothing skincare tool combo.</p>
+        <a href="https://amzn.in/d/haobgU2" target="_blank">Buy on Amazon</a>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="card">
+        <img src="IMG-20250811-WA0003.jpg" alt="Lip Plumping Gloss" />
+        <h3>Hydrating Lip Plumping Gloss</h3>
+        <p>Natural shine and fullness without irritation. Available in multiple shades.</p>
+        <a href="https://amzn.in/d/gsjrhmL" target="_blank">Buy on Amazon</a>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="card">
+        <img src="IMG-20250811-WA0001.jpg" alt="Hair Mask" />
+        <h3>Deep Conditioning Hair Mask</h3>
+        <p>Repair damage, restore shine, and strengthen your strands from root to tip.</p>
+        <a href="https://amzn.in/d/iLOtfgS" target="_blank">Buy on Amazon</a>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer>
+    © 2025 YourBrand | Affiliate Disclosure: This page contains Amazon affiliate links. I may earn a commission if you purchase through them — at no extra cost to you.
+  </footer>
+
+</body>
+</html>
